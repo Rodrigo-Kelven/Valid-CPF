@@ -1,0 +1,49 @@
+# Python: bytecode e caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Empacotamento / distribuição
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+ENV/
+
+# Ferramentas de qualidade e cobertura
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Segredos e configuração local
+.env
+.env.*
+!.env.example
+
+# Saídas geradas pelo resolvedor (podem conter CPFs)
+saida*.txt
+cpfs*.txt
+resultados*.txt
+*.log
+
+# Sistemas operacionais e editores
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
